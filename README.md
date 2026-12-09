@@ -4,30 +4,44 @@ Aluno: Pierre Serrato Teixeira · Turma 12.o 13.a · N.o 20
 Professor orientador: Jorge Silva
 
 ## Descrição
-O principal objetivo é criar uma experiência personalizada que combine a organização de conteúdos de entretenimento com a descoberta de novas obras e a interação entre utilizadores.
+O projeto consiste no desenvolvimento de uma plataforma web que reúne jogos,
+filmes e animes num único espaço, respondendo a um problema comum: quem consome
+estes três tipos de entretenimento tem de recorrer a várias aplicações para guardar listas, ler
+opiniões e descobrir novos títulos.
+A plataforma permite criar listas personalizadas, avaliar e comentar títulos, acompanhar
+estatísticas pessoais e receber recomendações adaptadas aos gostos de cada utilizador,
+através de um sistema de pontuação. O catálogo é alimentado por APIs externas. Conta ainda
+com uma componente social, onde os utilizadores podem partilhar opiniões, conquistas e
+discussões sobre os seus títulos favoritos.
+O principal objetivo é criar uma experiência personalizada que combine a organização do que
+se vê e joga com a descoberta de novas obras e a interação entre pessoas com interesses
+semelhantes.
 
 ## Objetivos
 - criar uma biblioteca pessoal para poder controlar o que ver e jogar
+- Fazer criticas sobre o que vimos
 - criar comunidades sobre o que gostamos
 - interagir com outros utilizadores
 
 ## Funcionalidades
 ### Núcleo mínimo (obrigatório)
+- [ ] Login e Pesquisa
 - [ ] Criação de Biblioteca Pessoal
+- [ ] Avaliações e comentários
 - [ ] Gestão de Perfil Pessoal
 - [ ] Algoritimo para sujestões
       
-### Extras (se houver tempo)
+### Extras (opcional)
 - [ ] Comunidade
 - [ ] Ranking
 
 ## Tecnologias
 | Camada | Tecnologia |
 | --- | --- |
-| Interface | HTML, CSS |
-| Servidor | PHP |
+| Interface | HTML, CSS, JavaScript, EJS |
+| Servidor | Node com Express |
 | Base de dados | MySQL |
-| Outras | APIs|
+| Outras | APIs ( ainda por decidir )|
 ## Base de dados (tabelas previstas)
 - POR DECIDIR
 
