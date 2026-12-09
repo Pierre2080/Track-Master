@@ -32,10 +32,10 @@ Page 3 of 5
 ## Planeamento
 | Fase | Período | Estado |
 | --- | --- | --- |
-| Análise e modelação da base de dados | [nov] | Por fazer |
+| Análise e modelação da base de dados | [nov] | Feito |
 | Desenvolvimento do núcleo mínimo | [dez – mar] | Por fazer |
 | Testes e correções | [abr] | Por fazer |
 | Relatório e apresentação | [mai – jul] | Por fazer |
 ## Registo de progresso
 - 29/10 – Criação do repositório
-- [data] apresentação do projeto.
+- 5 a 10/7 apresentação do projeto.
